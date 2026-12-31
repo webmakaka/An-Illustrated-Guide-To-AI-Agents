@@ -10,6 +10,8 @@ https://github.com/HandsOnLLM/An-Illustrated-Guide-To-AI-Agents/
 
 ### Книжный клуб по чтению данной книги в группе по средам в 17 UTC в Google Meet
 
+Первая встреча 06 января 2027
+
 <img src="./img/An-Illustrated-Guide-to-AI-Agents.webp" alt="An Illustrated Guide to AI Agents" height="400px" align="right">
 
 <br/><br/>
