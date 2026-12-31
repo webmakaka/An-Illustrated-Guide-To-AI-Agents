@@ -20,21 +20,10 @@ https://github.com/HandsOnLLM/An-Illustrated-Guide-To-AI-Agents/
 
 [![Telegram](https://img.shields.io/badge/Telegram-@rs_ai_club-26A5E4?logo=telegram&logoColor=white)](https://t.me/+VDL4vokIZBNmZjAy)
 
-<br/>
-
-Welcome! Here, you will find the code for the book [An Illustrated Guide to AI Agents](https://www.amazon.com/Illustrated-Guide-AI-Agents-Concepts/dp/B0GTYL2QSJ) written by [Maarten Grootendorst](https://www.linkedin.com/in/mgrootendorst/) and [Jay Alammar](https://www.linkedin.com/in/jalammar/). In this repository, you will:<br> 
-
-<p align="center"><b><i>"Build an Agent From Scratch!"</i></b></p> 
-
-Through the visually educational nature of this book and with **more than 300 custom made figures**, learn the practical tools and concepts you need to use AI Agents today!
 
 <br>
 
 ## Table of Contents - Build a `TinyAgent` from Scratch!
-
-The code examples in this repo are used for you to start building a `TinyAgent` entirely from scratch, using nothing more than LLM calls. You will learn how to create your own Agent that has memory, tools, and autonomy! 
-
-All examples can be run in Google Colab for **free** using their T4 GPU. You have options for running everything either locally or on the cloud without any additional costs involved.
 
 
 | Chapter  | Notebook  |
@@ -50,9 +39,8 @@ All examples can be run in Google Colab for **free** using their T4 GPU. You hav
 | Chapter 9: Multimodal Understanding  | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HandsOnLLM/An-Illustrated-Guide-To-AI-Agents/blob/main/chapter09/chapter09.ipynb)  |
 | Chapter 10: Coding Agents  |  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HandsOnLLM/An-Illustrated-Guide-To-AI-Agents/blob/main/chapter10/chapter10.ipynb)  |
 
-> [!TIP]
-> You can check the [setup](.setup/) folder for a quick-start guide to install all packages locally.
 
+<br/>
 
 ## A Unique Way of Learning
 
