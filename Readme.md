@@ -1,4 +1,7 @@
-# [Book][Maarten Grootendorst, Jay Alammar] An Illustrated Guide to AI Agents [ENG, 2026]
+# [Книга][Maarten Grootendorst, Jay Alammar] Иллюстрированное руководство по ИИ-агентам [ENG, 2026]
+
+**Оригинал:**  
+[Book][Maarten Grootendorst, Jay Alammar] An Illustrated Guide to AI Agents [ENG, 2026]
 
 **Оригинальный код**  
 https://github.com/HandsOnLLM/An-Illustrated-Guide-To-AI-Agents/
