@@ -60,7 +60,7 @@ That will allow you to run your `TinyAgent` from the terminal with only one comm
 tinyagent
 ```
 
-![../images/tinyagent_terminal.png](../images/tinyagent_terminal.png)
+![../img/tinyagent_terminal.png](../img/tinyagent_terminal.png)
 
 # Chapters
 

@@ -2,7 +2,7 @@
 
 The source code for "An Illustrated Guide to AI Agents" where you build an `TinyAgent` from scratch by building it up with one module at a time:
 
-![../../images/tinyagents.png](../../images/tinyagents.png)
+![../../img/tinyagents.png](../../img/tinyagents.png)
 
 The general idea is that each module is self-contained and added to the `TinyAgent` with minimal changes when progressing through the book. At the end, you will have learned about each module in detail and can **Build an Agent from Scratch** like so:
 
