@@ -4,13 +4,27 @@
 https://github.com/HandsOnLLM/An-Illustrated-Guide-To-AI-Agents/
 
 
+<img src="./img/An-Illustrated-Guide-to-AI-Agents.webp" alt="An Illustrated Guide to AI Agents" height="400px" align="right">
+
+<br/><br/>
+
+<img src="./img/ai-book-club.png" alt="Книжный клуб" height="400px" >
+
+<br/>
+
+AI Systems Craftsmanship
+
+[![Telegram](https://img.shields.io/badge/Telegram-@matematika__org-26A5E4?logo=telegram&logoColor=white)](https://t.me/+VDL4vokIZBNmZjAy)
+
+<br/>
+
 Welcome! Here, you will find the code for the book [An Illustrated Guide to AI Agents](https://www.amazon.com/Illustrated-Guide-AI-Agents-Concepts/dp/B0GTYL2QSJ) written by [Maarten Grootendorst](https://www.linkedin.com/in/mgrootendorst/) and [Jay Alammar](https://www.linkedin.com/in/jalammar/). In this repository, you will:<br> 
 
 <p align="center"><b><i>"Build an Agent From Scratch!"</i></b></p> 
 
 Through the visually educational nature of this book and with **more than 300 custom made figures**, learn the practical tools and concepts you need to use AI Agents today!
 
-<img src="/images/cover.webp" width="400" alt="Cover">
+
 
 <br>
 
