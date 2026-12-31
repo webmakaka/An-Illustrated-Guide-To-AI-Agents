@@ -3,6 +3,9 @@
 **Оригинальный код**  
 https://github.com/HandsOnLLM/An-Illustrated-Guide-To-AI-Agents/
 
+<br/>
+
+### Книжный клуб по чтению данной книги в группе по средам в 17 UTC в Google Meet
 
 <img src="./img/An-Illustrated-Guide-to-AI-Agents.webp" alt="An Illustrated Guide to AI Agents" height="400px" align="right">
 
@@ -12,9 +15,7 @@ https://github.com/HandsOnLLM/An-Illustrated-Guide-To-AI-Agents/
 
 <br/>
 
-AI Systems Craftsmanship
-
-[![Telegram](https://img.shields.io/badge/Telegram-@matematika__org-26A5E4?logo=telegram&logoColor=white)](https://t.me/+VDL4vokIZBNmZjAy)
+[![Telegram](https://img.shields.io/badge/Telegram-@rs_ai_club-26A5E4?logo=telegram&logoColor=white)](https://t.me/+VDL4vokIZBNmZjAy)
 
 <br/>
 
@@ -24,10 +25,7 @@ Welcome! Here, you will find the code for the book [An Illustrated Guide to AI A
 
 Through the visually educational nature of this book and with **more than 300 custom made figures**, learn the practical tools and concepts you need to use AI Agents today!
 
-
-
 <br>
-
 
 ## Table of Contents - Build a `TinyAgent` from Scratch!
 
@@ -51,37 +49,6 @@ All examples can be run in Google Colab for **free** using their T4 GPU. You hav
 
 > [!TIP]
 > You can check the [setup](.setup/) folder for a quick-start guide to install all packages locally.
-
-
-## Reviews
-
-> "*The authors are exceptional builders, and this book is a testament to the depth of their knowledge. The generous illustrations and hands-on TinyAgent exercise make the concepts approachable, intuitive, and fun to learn.*"
->    
-> **Chip Huyen** - author of [AI Engineering](https://www.oreilly.com/library/view/ai-engineering/9781098166298/) and [Designing Machine Learning Systems](https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/)
-
----
-
-> "*I have thought a lot about how to teach AI systems, and this book still surprised me with how much of the domain of modern AI agents it could make clear through illustrations. Maarten and Jay do an impressive job identifying and explaining the timeless ideas in this fast-moving field, and I expect this to become the first book I recommend to anyone who wants to understand how modern agents work and how to build them.*"
->
-> **Omar Khattab** - assistant professor, MIT EECS.
-
----
-
-> "*Grootendorst and Alammar explain the entire AI agent stack, from tokenization to multiagent systems, in an engaging visual style. As the field evolves, this book will continue to serve as a useful reference because it covers the subject matter so thoroughly.*"
->
-> **Ofir Press** - research scientist at Meta FAIR, coauthor of SWE-bench and SWE-agent.
-
----
-
-## [Bonus content!](bonus/)
-
-We attempted to put as much information into the book without it being overwhelming. However, even with more than 300 visuals there is still much to discover!
-
-We continue to create free visual guides that complement the book and go more in-depth into new and [exciting topics](bonus/):
-
-| [A Visual Guide to Gemma 4](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-gemma-4) | [A Visual Guide to Multimodal Generation](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-multimodal-generation) | [A Visual Guide to Agent Harnesses](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses) |
-|:---:|:---:|:---:|
-| [<img src="bonus/images/gemma-4.png" width="300" alt="A Visual Guide to Gemma 4">](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-gemma-4) | [<img src="bonus/images/multimodal-generation.png" width="300" alt="A Visual Guide to Multimodal Generation">](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-multimodal-generation) | [<img src="bonus/images/agent-harnesses.png" width="300" alt="A Visual Guide to Agent Harnesses">](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses) |
 
 
 ## A Unique Way of Learning
