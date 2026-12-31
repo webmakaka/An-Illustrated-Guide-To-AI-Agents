@@ -21,6 +21,14 @@ https://github.com/HandsOnLLM/An-Illustrated-Guide-To-AI-Agents/
 [![Telegram](https://img.shields.io/badge/Telegram-@rs_ai_club-26A5E4?logo=telegram&logoColor=white)](https://t.me/+VDL4vokIZBNmZjAy)
 
 
+<br/>
+
+## Уникальный способ обучения
+
+Мы хотели сделать нечто особенное и дать читателям возможность создать агента с нуля. Однако мы не остановились на этом и решили превратить процесс создания агента в модульный опыт, который повышает эффективность обучения. Постепенно добавляя компоненты по одному, становится гораздо понятнее, как именно работает агент.
+
+![./img/tinyagents.png](./img/tinyagents.png)
+
 <br>
 
 ## Оглавление:
@@ -38,17 +46,4 @@ https://github.com/HandsOnLLM/An-Illustrated-Guide-To-AI-Agents/
 | 08: Multi-Agent Collaboration  | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HandsOnLLM/An-Illustrated-Guide-To-AI-Agents/blob/main/chapter08/chapter08.ipynb)  |
 | 09: Multimodal Understanding  | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HandsOnLLM/An-Illustrated-Guide-To-AI-Agents/blob/main/chapter09/chapter09.ipynb)  |
 | 10: Coding Agents  |  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HandsOnLLM/An-Illustrated-Guide-To-AI-Agents/blob/main/chapter10/chapter10.ipynb)  |
-
-
-<br/>
-
-## A Unique Way of Learning
-
-We wanted to do something special this time around and allow readers to **Build an Agent From Scratch**! However, we did not stop there and wanted the act of building the Agent to be a modular experience that enhances the learning experience. By iteratively adding components, one at a time, it becomes much more intuitive how an Agent actually works.
-
-<img width="1432" height="880" alt="book" src="https://github.com/user-attachments/assets/9d91c412-1a82-411a-b591-c760e10b4645" />
-
-We decided to combine this with creative (if we say so ourselves) ways to explain what is happening and how each added component affects your `TinyAgent`!
-
-
 
