@@ -59,29 +59,13 @@ We wanted to do something special this time around and allow readers to **Build 
 
 We decided to combine this with creative (if we say so ourselves) ways to explain what is happening and how each added component affects your `TinyAgent`!
 
-![images/tinyagents.png](images/tinyagents.png)
+![./img/tinyagents.png](./img/tinyagents.png)
 
 Through a philosophy centered around modularity, each chapter can neatly cover a single topic. As such, that allows us to do things like annotate code to help you understand what reason is for specific lines of code.
 
-![images/annotated.png](images/annotated.png)
+![./img/annotated.png](./img/annotated.png)
 
 As we are building up your `TinyAgent` there might be many code changes happening in certain chapters. To illustrate the effect of these changes on your `TinyAgent`, we made use of diffs as a way to ease the learning curve.
 
-![images/diffs.png](images/diffs.png)
+![./img/diffs.png](./img/diffs.png)
 
-
-## Citation
-
-Please consider citing the book if you consider it useful for your research:
-
-```
-@book{illustrated-agents-book,
-  author       = {Maarten Grootendorst and Jay Alammar},
-  title        = {An Illustrated Guide to AI Agents},
-  publisher    = {O'Reilly},
-  year         = {2026},
-  isbn         = {979-8341662698},
-  url          = {https://www.oreilly.com/library/view/an-illustrated-guide/9798341662681/},
-  github       = {https://github.com/HandsOnLLM/An-Illustrated-Guide-To-AI-Agents}
-}
-```
